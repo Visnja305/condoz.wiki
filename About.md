@@ -1,0 +1,1 @@
+Condoz is the all-in-one resident app and property management platform for high end condominiums.
