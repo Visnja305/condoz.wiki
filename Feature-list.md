@@ -1,4 +1,5 @@
 Users
+<br>
 -can sign up,login and log out
 -demo user option
 -only if a user logs in can visit the website
