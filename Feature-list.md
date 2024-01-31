@@ -17,6 +17,7 @@ User profile
 <br>
 
 Events
+<br>
 -users can create, update and delete an event they created
 <br>
 
