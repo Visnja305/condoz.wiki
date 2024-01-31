@@ -21,7 +21,7 @@ Events
 -users can create, update and delete an event they created
 <br>
 
-Page for communication with property management
+Notifications/services
 <br>
 -users can pay their bills
 <br>
